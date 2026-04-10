@@ -10,4 +10,3 @@ export default class Autor {
     this.edad         = Number(edad);
   }
 }
-y
